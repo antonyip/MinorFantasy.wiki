@@ -1,1 +1,1 @@
-Welcome to the HexaTD wiki!
+Turn based AI Battle Game
